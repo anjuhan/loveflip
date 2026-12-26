@@ -1,7 +1,7 @@
-@font-face{font-family:Pretendard;src:url(font.woff2) format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:Logo;src:url(logo.woff2);font-weight:300 700;font-display:swap}
+@font-face{font-family:Dot;src:url(font.woff2?v=2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Dot;src:url(logo.woff2?v=2);font-weight:700;font-display:swap}
 *{box-sizing:border-box}
-:root{--ink:#533c4b;--pink:#f74c91;--line:#f3d9e6;--pale:#fff1f7;--mute:#987985;--space:clamp(22px,3.25vh,38px);font-family:Pretendard,'Apple SD Gothic Neo',sans-serif;color:var(--ink);background:#fff8fb}
+:root{--ink:#533c4b;--pink:#f74c91;--line:#f3d9e6;--pale:#fff1f7;--mute:#987985;--space:clamp(22px,3.25vh,38px);font-family:Dot,'Apple SD Gothic Neo',sans-serif;color:var(--ink);background:#fff8fb}
 body,h1,h2,p{margin:0}
 body{min-height:100svh;background-image:radial-gradient(#f9e6ee 1px,transparent 1px);background-size:18px 18px}
 button,input{font:inherit;color:inherit}
@@ -15,7 +15,7 @@ header{background:#fffdfe;border-bottom:1px solid #f5dbe6}
 .bar,main{margin:auto;width:min(91%,1230px)}
 .bar,.tools,h1,nav,section.panel,.dock,.section-title,.row,.choice,.split,#tip{display:flex;align-items:center}
 .bar{height:86px;justify-content:space-between}
-h1{font:700 2.65rem/1 Logo,sans-serif;letter-spacing:-1.8px;gap:5px;transform:rotate(-3deg);user-select:none;color:#ff6da5;white-space:nowrap}
+h1{font:700 2.65rem/1 Dot,sans-serif;letter-spacing:-1.8px;gap:5px;transform:rotate(-3deg);user-select:none;color:#ff6da5;white-space:nowrap}
 h1 span{position:relative;paint-order:stroke fill;-webkit-text-stroke:2px #fff;text-shadow:0 2px #fff;transform:skew(-6deg)}
 h1 span:before{content:attr(data-label);position:absolute;inset:0;z-index:-1;-webkit-text-stroke:5px #b94171;text-shadow:0 3px #b94171}
 .tools{gap:9px}
@@ -55,7 +55,7 @@ h2{font-size:1.12rem;letter-spacing:-.03em;font-weight:750}
 .swatch[aria-pressed=true],.pick.selected,.pattern[aria-pressed=true]{outline:2.5px solid #ff5b99;outline-offset:3px}
 .swatch svg{filter:drop-shadow(0 1px 1px #95527350);width:55%}
 .pick{background:conic-gradient(#ffabc5,#ffa87b,#ffe581,#98e997,#7de2eb,#95adff,#d29aff,#ffabc5)}
-.pick:after{content:'+';background:white;width:72%;height:72%;border-radius:50%;display:grid;place-items:center;font:600 1.28rem/1 Arial;color:#725365}
+.pick:after{content:'+';background:white;width:72%;height:72%;border-radius:50%;display:grid;place-items:center;font:600 1.28rem/1 Dot;color:#725365}
 .pick input{opacity:0;width:100%;height:100%;position:absolute;cursor:pointer;z-index:2}
 .choice{position:relative;flex:1;flex-direction:column;padding:9px 2px 10px;gap:6px;background:#fffafd;border:1.5px solid #f1e2ea;border-radius:17px;font-size:.92rem;font-weight:600;min-width:0}
 .choice[aria-pressed=true],.split button[aria-pressed=true]{border-color:#ff69a4;background:#fff0f6;color:#e93880;box-shadow:0 0 0 1px #ff69a4 inset}
@@ -127,3 +127,66 @@ button.tiny[aria-pressed=true]{text-decoration:underline;text-underline-offset:4
  #stage:not(.big){position:sticky;top:0;z-index:2;box-shadow:0 0 0 7px #fff8fb,0 8px 14px #b3396e26}
  #options input,#options button{scroll-margin-top:calc(51svh + 26px)}
 }
+
+h1 {letter-spacing:-.08em;transform:none;font-size:2.38rem;gap:8px}
+h1 span{transform:none;word-spacing:.05em;-webkit-text-stroke:0;text-shadow:0 2px white}
+h1 span:before{-webkit-text-stroke:4px #bc4575}
+nav{padding:0 9px}
+nav button{width:25%;flex-direction:column;font-size:.95rem;letter-spacing:-.045em;padding:12px 0 15px;gap:7px}
+nav svg{width:29px;height:29px}
+#options{gap:20px;padding-block:24px}
+h2{font-size:1.03rem}
+.small,.foot,.tiny{font-weight:400;letter-spacing:-.03em}
+.tools button,.secondary,.soft,.primary, .split button,.field,.choice,.dock button,.up{letter-spacing:-.055em}
+.field{font-size:.9rem}
+.choice,.split button,.up{font-size:.9rem}
+#tip{font-size:.85rem;letter-spacing:-.04em}
+.sticker-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.tile{border:1px solid #edd9f0;background:linear-gradient(135deg,#fff3fb,#f2eeff);border-radius:12px;aspect-ratio:1;min-width:0}
+.tile:hover{border-color:#f679ae}
+.tile canvas{width:96%;filter:drop-shadow(0 2px 1px #76458632);pointer-events:none}
+.shine-toggle{display:flex;justify-content:space-between;align-items:center;color:var(--ink);font-size:.92rem;letter-spacing:-.035em;font-weight:700;cursor:pointer}
+.shine-toggle b{color:#f34e95;text-shadow:0 0 5px #ff9eba;font-size:1.25rem}
+.shine-toggle input{appearance:none;position:relative;background:#ddced7;width:43px;height:25px;border-radius:25px;margin:0;cursor:pointer}
+.shine-toggle input:after{position:absolute;content:'';background:#fff;width:19px;height:19px;border-radius:50%;top:3px;left:3px;transition:transform .15s}
+.shine-toggle input:checked{background:#ff69a1}
+.shine-toggle input:checked:after{transform:translateX(18px)}
+.photo-tuning{margin-top:18px}
+@media(min-width:801px) and (max-height:830px){
+#options{gap:15px;padding-block:18px}.section-title{margin-bottom:11px}
+nav button{padding:10px 0;gap:4px}nav svg{height:25px}
+}
+@media(max-width:1040px){
+ .dock button{padding-inline:10px;font-size:.9rem}
+}
+@media(max-width:800px){
+ h1{font-size:1.69rem;gap:4px}
+ nav button{padding:10px 0;font-size:.88rem;gap:4px}
+ nav svg{height:25px}
+ .dock button{padding-inline:9px;gap:4px;font-size:.84rem}
+ .tools button{font-size:.86rem}
+}
+@media(max-width:480px){
+ h1{font-size:1.28rem;gap:3px}
+ #options{padding:20px 17px;gap:22px}
+ #save{padding:0 9px}
+ .small,.tiny{font-size:.8rem}
+ .choice,.split button,.up{font-size:.83rem}
+ .sticker-grid{gap:5px}
+}
+@media(max-width:374px){
+ .tools button{min-width:25px}
+ .dock button{padding-inline:7px;font-size:.79rem}
+ h1{font-size:1.18rem}
+ .dock button svg{width:15px}
+ .split button,.choice{font-size:.78rem}
+}
+h1{letter-spacing:0}
+h1 span{isolation:isolate;text-shadow:0 1.5px white}
+h1 span:before{-webkit-text-stroke:3px #bc4575;text-shadow:0 3px #bc4575}
+.layers{display:flex;gap:6px;padding:2px 1px 5px;overflow-x:auto;max-width:100%;margin-bottom:11px}
+.layers .tile{flex:0 0 42px;height:42px;border-radius:9px}
+.layers .tile[aria-pressed=true]{border:2px solid #ff5d9a;background:#ffdfea}
+#options>div{min-width:0;width:100%}
+@media(max-width:450px){h1{font-size:1.26rem}h1 span:before{-webkit-text-stroke:2px #bc4575}}
+@media(max-width:370px){h1{font-size:1.09rem}h1 svg:first-child{width:32px}}
