@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff7fb"><title>Love Flip ♡ 폴더폰 꾸미기</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./font.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<header><div class="bar">
+<h1 aria-label="Love Flip"><svg viewBox="0 0 76 56" width="69" aria-hidden="true"><g stroke="#ab466b" stroke-width="2.5" stroke-linejoin="round"><path fill="#fff" d="M23 20 3 12Q0 22 10 26Q6 32 17 34Q14 41 31 39L45 39Q62 41 59 34Q70 32 66 26Q76 22 73 12L53 20"/><path stroke="#ecadc5" d="m10 26 9 3m47-3-9 3M17 34l6 1m36-1-6 1"/><path fill="#ff72a5" d="M38 49 18 29C5 12 25 0 38 15 51 0 71 12 58 29Z"/></g><path fill="#ffd9ea" d="M20 19q4-10 12-5-6 1-8 7-4 3-4-2"/><path d="m28 33 10 10 14-14" fill="none" stroke="#f04d86" stroke-width="3"/></svg><span data-label="Love Flip">Love Flip</span><svg width="32" viewBox="0 0 32 45"><path d="m13 4 3 8 7 3-7 3-3 8-3-8-7-3 7-3Z" fill="#ffdf72" stroke="#c77062" stroke-width="1.6"/><path d="m25 26 1.8 4.2L31 32l-4.2 1.8L25 38l-2-4.2-4-1.8 4-1.8Z" fill="#ff87b2"/></svg></h1>
+<div class="tools">
+<button id="undo" aria-label="실행 취소" title="실행 취소" disabled></button><button id="redo" aria-label="다시 실행" title="다시 실행" disabled></button>
+<i></i><button id="reset" aria-label="초기화"></button><button class="primary" id="save"></button>
+</div></div></header>
+<main>
+<section id="stage" aria-label="폴더폰 미리보기">
+<canvas id="bg"></canvas>
+<canvas id="view" aria-label="3D 폴더폰. 드래그하거나 방향키로 회전하고, 누르면 열고 닫혀요." tabindex="0"></canvas>
+<button id="expand" title="크게 보기" aria-label="크게 보기"></button>
+<div class="dock"><button id="fold"></button><i></i><button id="spin"></button><i></i><button id="home"></button></div>
+<div id="tip"></div>
+</section>
+<section class="panel">
+<nav aria-label="꾸미기 항목"></nav>
+<div id="options"></div>
+</section>
+</main>
+<dialog id="modal"><div id="sheet"></div></dialog>
+<div id="toast" role="status"></div>
+<input type="file" id="upload" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+<script src="./app.js" defer></script></body></html>
