@@ -190,3 +190,10 @@ h1 span:before{-webkit-text-stroke:3px #bc4575;text-shadow:0 3px #bc4575}
 #options>div{min-width:0;width:100%}
 @media(max-width:450px){h1{font-size:1.26rem}h1 span:before{-webkit-text-stroke:2px #bc4575}}
 @media(max-width:370px){h1{font-size:1.09rem}h1 svg:first-child{width:32px}}
+.charm-choices{gap:5px}
+.charm-choices .choice{font-size:.8rem;border-radius:13px;white-space:nowrap;letter-spacing:-.07em;padding-inline:0}
+.charm-choices .choice svg{width:82%;height:41px}
+#degrees{font-size:.8rem;color:#de387e;display:inline-block}
+.tilt-tools button{background:#fff3f9;border-color:#ffcee1;color:#bc3675;font-size:.91rem;height:38px}
+@media(max-width:370px){.charm-choices{display:grid;grid-template-columns:repeat(3,1fr)}.charm-choices .choice{flex-direction:row;height:45px}.charm-choices .choice svg{width:32px}}
+#options .lid-link{width:100%;min-height:38px;flex:none;font-size:.93rem;color:#e73f84;background:#fff3fa;border-color:#ffcce1}
