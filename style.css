@@ -197,3 +197,20 @@ h1 span:before{-webkit-text-stroke:3px #bc4575;text-shadow:0 3px #bc4575}
 .tilt-tools button{background:#fff3f9;border-color:#ffcee1;color:#bc3675;font-size:.91rem;height:38px}
 @media(max-width:370px){.charm-choices{display:grid;grid-template-columns:repeat(3,1fr)}.charm-choices .choice{flex-direction:row;height:45px}.charm-choices .choice svg{width:32px}}
 #options .lid-link{width:100%;min-height:38px;flex:none;font-size:.93rem;color:#e73f84;background:#fff3fa;border-color:#ffcce1}
+.charm-range .field{flex:1}
+.charm-range .tiny{width:62px;background:#fff0f6;color:#d93d7c;border-radius:11px;height:34px}
+.cut{padding:14px;border-radius:16px;border:1px solid #ffdaea;background:#fff9fc;margin:3px 0 6px}
+.cut .ink,.cut .pick{width:11.4%;aspect-ratio:1;border-radius:50%;background-color:var(--sw);box-shadow:inset 0 0 0 1px #66384720,inset 0 -3px #6a375211}
+.cut .ink[aria-pressed=true]{outline:2px solid #ff63a2;outline-offset:2px}
+.ink-value{display:flex;gap:7px;align-items:center;font-size:.88rem}
+.ink-value i,#chip{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px #66384720;margin:0}
+.cut .soft{height:37px;font-size:.87rem;width:48%;border-radius:11px}
+#sample{display:block;max-width:100%;max-height:44svh;margin:auto;border-radius:13px;cursor:crosshair;touch-action:none;background:repeating-conic-gradient(#f9edf4 0 25%,white 0 50%) 0/22px 22px}
+#sheet:has(#sample){grid-template-columns:minmax(0,1fr)}
+#sample+ .foot{font-size:.8rem}
+#sheet #useColor{font-size:.95rem}
+[data-act=upload][data-v="4"],[data-act=upload][data-v="5"]{height:49px}
+#floatLayer{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@media(max-width:800px) and (min-height:600px){
+ .cut,nav button{scroll-margin-top:calc(clamp(335px,51svh,549px) + 17px)}
+}
